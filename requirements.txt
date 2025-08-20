@@ -1,0 +1,8 @@
+fastai==2.7.19
+fastcore==1.7.29 
+ipykernel==6.29.5
+tsai==0.4.0
+wfdb==4.3.0
+joblib==1.5.1
+scikit-learn==1.6.1
+adamp==0.3.0
